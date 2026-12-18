@@ -162,7 +162,3 @@ Fill only the values you need. Never commit a file containing real keys. Configu
 - Save interview progress and feedback across sessions.
 - Add document retrieval and source citations for longer PDFs.
 - Improve provider error handling, session isolation and temporary audio cleanup.
-
-## Author
-
-Hariprasad Reddy
